@@ -8,6 +8,14 @@
 
 가든과 같은 최근 수정일(source_lastmod, 없으면 source_date) 기준으로 538개 문서를 최신순으로 모았습니다. 각 항목은 제목, 작성·수정일, 태그, 요약과 읽기 링크를 담습니다.
 
+## 임베디드시스템 피지컬컴퓨팅 펌웨어
+
+작성 2025-05-16 · 수정 2026-12-02 · 태그 bib, edgeai, embedded, firmware, iot, linux, mcu, meta, physicalcomputing, rtos, system, yocto
+
+임베디드 시스템 — 하드웨어·펌웨어·물리세계 상호작용의 기술 스택
+
+[가든 원본에서 읽기 →](https://notes.junghanacs.com/meta/20250516T110351/)
+
 ## 재현성 복기
 
 작성 2024-12-07 · 수정 2026-11-24 · 태그 bib, emacs, literate, meta, orgmode, replay, reproducibility
@@ -375,14 +383,6 @@ VPN, 방화벽, 포트, 암호를 함께 다루며 AI 시대의 개인정보 보
 에이전트를 가두지 않고 \"이 안에서는 같은 규칙으로 함께 일하자\"는 프로토콜 — 놀이터의 경계이자 신뢰의 구조로서 울타리(fence)·샌드박스(sandbox)·터널(tunnel)을 한데 묶는다.
 
 [가든 원본에서 읽기 →](https://notes.junghanacs.com/meta/20241023T072322/)
-
-## 임베디드시스템 피지컬컴퓨팅 펌웨어
-
-작성 2025-05-16 · 수정 2026-08-24 · 태그 bib, edgeai, embedded, firmware, iot, linux, mcu, meta, physicalcomputing, rtos, system, yocto
-
-임베디드 시스템 — 하드웨어·펌웨어·물리세계 상호작용의 기술 스택
-
-[가든 원본에서 읽기 →](https://notes.junghanacs.com/meta/20250516T110351/)
 
 ## 인공지능 수학 물리 학습역학
 

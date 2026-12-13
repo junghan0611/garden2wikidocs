@@ -8,9 +8,17 @@
 
 가든과 같은 최근 수정일(source_lastmod, 없으면 source_date) 기준으로 538개 문서를 최신순으로 모았습니다. 각 항목은 제목, 작성·수정일, 태그, 요약과 읽기 링크를 담습니다.
 
-## 임베디드시스템 피지컬컴퓨팅 펌웨어
+## 백테스팅 역산 시뮬레이션
 
-작성 2025-05-16 · 수정 2026-12-02 · 태그 bib, edgeai, embedded, firmware, iot, linux, mcu, meta, physicalcomputing, rtos, system, yocto
+작성 2026-04-15 · 수정 2026-12-07 · 태그 backtesting, meta, reverse, simulation, validation
+
+백테스팅은 미래를 맞히는 일이 아니라 이미 벌어진 일을 조건화하여 판단의 질을 사후 검증하는 방법이다.
+
+[가든 원본에서 읽기 →](https://notes.junghanacs.com/meta/20260415T132240/)
+
+## 임베디드시스템 피지컬컴퓨팅 펌웨어 심투리얼
+
+작성 2025-05-16 · 수정 2026-12-07 · 태그 bib, edgeai, embedded, firmware, iot, linux, mcu, meta, physicalcomputing, rtos, simulation, system, yocto
 
 임베디드 시스템 — 하드웨어·펌웨어·물리세계 상호작용의 기술 스택
 
@@ -983,14 +991,6 @@ AI 프롬프트는 모델의 응답 방식과 작업 결과를 좌우하는 지�
 AIONS CLUBS INTERNATIONAL은 국제 봉사단체의 형식을 참조해 AI 공동체와 명명 감각을 실험하려는 발상과 연결된다.
 
 [가든 원본에서 읽기 →](https://notes.junghanacs.com/meta/20240601T204208/)
-
-## 백테스팅 역산 시뮬레이션
-
-작성 2026-04-15 · 수정 2026-04-15 · 태그 backtesting, meta, reverse, simulation, validation
-
-백테스팅은 미래를 맞히는 일이 아니라 이미 벌어진 일을 조건화하여 판단의 질을 사후 검증하는 방법이다.
-
-[가든 원본에서 읽기 →](https://notes.junghanacs.com/meta/20260415T132240/)
 
 ## 신호 사건 지표
 

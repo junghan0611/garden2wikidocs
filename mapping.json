@@ -1,4 +1,16 @@
 {
+  "20261214T000000": {
+    "path": "pages/journal/20261214T000000.md",
+    "subject": "2026-12-14~2026-12-20_W50",
+    "folder": "journal",
+    "source_url": "https://notes.junghanacs.com/journal/20261214T000000/",
+    "source_date": "2026-12-14T00:00:00+09:00",
+    "source_lastmod": "2026-12-14T17:13:00+09:00",
+    "description": "GLGMAN AWAKE",
+    "tags": [
+      "journal"
+    ]
+  },
   "20261207T000000": {
     "path": "pages/journal/20261207T000000.md",
     "subject": "2026-12-07~2026-12-13_W49",
@@ -6,7 +18,7 @@
     "source_url": "https://notes.junghanacs.com/journal/20261207T000000/",
     "source_date": "2026-12-07T00:00:00+09:00",
     "source_lastmod": "2026-12-07T17:13:00+09:00",
-    "description": "GLGMAN AWAKE",
+    "description": "MuJoCo에 액추에이터를 놓고 형제들과 실험하는 ‘대장간’을 그리다가, 이틀의 현장 대응을 거치며 같은 문제를 사무실에서도 재현할 계측 지그가 필요하다는 데 닿았다. 일요일에는 entwurf 0.80.0을 내놓고, 스페인에서 Denote 도구를 쓰던 oneingan에게 한국어로 직접 감사를 전하며 실무 형제와 비서실장, OpenClaw의 ‘가상의 집’이 각자 어떤 자리를 맡는지 풀어 썼다.",
     "tags": [
       "journal"
     ]
@@ -1711,13 +1723,31 @@
     "page_id": 380374,
     "url": "https://wikidocs.net/380374"
   },
+  "20260415T132240": {
+    "path": "pages/meta/20260415T132240.md",
+    "subject": "20261207 백테스팅 역산 시뮬레이션",
+    "folder": "meta",
+    "source_url": "https://notes.junghanacs.com/meta/20260415T132240/",
+    "source_date": "2026-04-15T13:22:00+09:00",
+    "source_lastmod": "2026-12-07T15:42:00+09:00",
+    "description": "백테스팅은 미래를 맞히는 일이 아니라 이미 벌어진 일을 조건화하여 판단의 질을 사후 검증하는 방법이다.",
+    "tags": [
+      "backtesting",
+      "meta",
+      "reverse",
+      "simulation",
+      "validation"
+    ],
+    "page_id": 381014,
+    "url": "https://wikidocs.net/381014"
+  },
   "20250516T110351": {
     "path": "pages/meta/20250516T110351.md",
-    "subject": "20261202 임베디드시스템 피지컬컴퓨팅 펌웨어",
+    "subject": "20261207 임베디드시스템 피지컬컴퓨팅 펌웨어 심투리얼",
     "folder": "meta",
     "source_url": "https://notes.junghanacs.com/meta/20250516T110351/",
     "source_date": "2025-05-16T11:03:00+09:00",
-    "source_lastmod": "2026-12-02T14:48:00+09:00",
+    "source_lastmod": "2026-12-07T15:42:00+09:00",
     "description": "임베디드 시스템 — 하드웨어·펌웨어·물리세계 상호작용의 기술 스택",
     "tags": [
       "bib",
@@ -1730,6 +1760,7 @@
       "meta",
       "physicalcomputing",
       "rtos",
+      "simulation",
       "system",
       "yocto"
     ],
@@ -4017,24 +4048,6 @@
     ],
     "page_id": 380597,
     "url": "https://wikidocs.net/380597"
-  },
-  "20260415T132240": {
-    "path": "pages/meta/20260415T132240.md",
-    "subject": "20260415 백테스팅 역산 시뮬레이션",
-    "folder": "meta",
-    "source_url": "https://notes.junghanacs.com/meta/20260415T132240/",
-    "source_date": "2026-04-15T13:22:00+09:00",
-    "source_lastmod": "2026-04-15T13:22:00+09:00",
-    "description": "백테스팅은 미래를 맞히는 일이 아니라 이미 벌어진 일을 조건화하여 판단의 질을 사후 검증하는 방법이다.",
-    "tags": [
-      "backtesting",
-      "meta",
-      "reverse",
-      "simulation",
-      "validation"
-    ],
-    "page_id": 381014,
-    "url": "https://wikidocs.net/381014"
   },
   "20260415T132239": {
     "path": "pages/meta/20260415T132239.md",
@@ -36837,6 +36850,21 @@
     "page_id": 381123,
     "url": "https://wikidocs.net/381123"
   },
+  "20260222T090000": {
+    "path": "pages/botlog/20260222T090000.md",
+    "subject": "20261213 denotecli: 담당자 day-query 설계 검토 통합 타임라인 스펙",
+    "folder": "botlog",
+    "source_url": "https://notes.junghanacs.com/botlog/20260222T090000/",
+    "source_date": "2026-02-22T09:00:00+09:00",
+    "source_lastmod": "2026-12-13T06:19:00+09:00",
+    "description": "저널·노트·커밋·건강 데이터를 하루 단위로 엮어 보는 day-query 통합 타임라인 스펙과 검토를 담는다.",
+    "tags": [
+      "botlog",
+      "timeline"
+    ],
+    "page_id": 382541,
+    "url": "https://wikidocs.net/382541"
+  },
   "20260518T181305": {
     "path": "pages/botlog/20260518T181305.md",
     "subject": "20261123 NEXT.md 핸드오프 패턴 검증 기준 내장 + 새 세션이 무너지지 않는 3층 구조 책갈피",
@@ -37092,21 +37120,6 @@
     ],
     "page_id": 382545,
     "url": "https://wikidocs.net/382545"
-  },
-  "20260222T090000": {
-    "path": "pages/botlog/20260222T090000.md",
-    "subject": "20260911 denotecli: 담당자 day-query 설계 검토 통합 타임라인 스펙",
-    "folder": "botlog",
-    "source_url": "https://notes.junghanacs.com/botlog/20260222T090000/",
-    "source_date": "2026-02-22T09:00:00+09:00",
-    "source_lastmod": "2026-09-11T15:14:00+09:00",
-    "description": "저널·노트·커밋·건강 데이터를 하루 단위로 엮어 보는 day-query 통합 타임라인 스펙과 검토를 담는다.",
-    "tags": [
-      "botlog",
-      "timeline"
-    ],
-    "page_id": 382541,
-    "url": "https://wikidocs.net/382541"
   },
   "20260303T195201": {
     "path": "pages/botlog/20260303T195201.md",

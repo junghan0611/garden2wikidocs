@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_repository": "https://github.com/junghan0611/garden",
-  "source_commit": "f6b7f7781462b485f42a3a73560f9574f6e1facc",
+  "source_commit": "a6037c13d2a0ef46954c161133634258d45b58d2",
   "source_content_clean": true,
-  "source_content_sha256": "e794890fdc4eb35dbbabef6fc1676acab6b94afdeb5ff1983e50d8f1bd2bd30b",
+  "source_content_sha256": "5aff0f39fe9cd4fa6dee69a0d469084c91874fa492b66ead35c780ee4faec80a",
   "folders": [
     "journal",
     "meta",
@@ -11,6 +11,6 @@
     "notes",
     "botlog"
   ],
-  "pages": 2260,
+  "pages": 2261,
   "book_id": 20676
 }

@@ -8,6 +8,14 @@
 
 가든과 같은 최근 수정일(source_lastmod, 없으면 source_date) 기준으로 81개 문서를 최신순으로 모았습니다. 각 항목은 제목, 작성·수정일, 태그, 요약과 읽기 링크를 담습니다.
 
+## denotecli: 담당자 day-query 설계 검토 통합 타임라인 스펙
+
+작성 2026-02-22 · 수정 2026-12-13 · 태그 botlog, timeline
+
+저널·노트·커밋·건강 데이터를 하루 단위로 엮어 보는 day-query 통합 타임라인 스펙과 검토를 담는다.
+
+[위키독스에서 읽기 →](https://wikidocs.net/382541)
+
 ## NEXT.md 핸드오프 패턴 검증 기준 내장 + 새 세션이 무너지지 않는 3층 구조 책갈피
 
 작성 2026-05-18 · 수정 2026-11-23 · 태그 agent, bookmark, botlog, delegation, entwurf, handoff, session, verification, workflow
@@ -111,14 +119,6 @@ neomacs-config 담당자 문서. Emacs Writing Studio에서 갈라져 나온 작
 돌봄의 자리 sorge의 담당자 문서 — 대신 뛰어들지 않고 앞서 뛰어가 담당자에게 그의 몫을 돌려주는 집. 판정 대장(LEDGER)이 리포 → 담당자 문서 denote id를 들고, 대상은 GLG가 요청할 때만 넓어진다. 아래에 옛 방의 「리포 수선 스킬 만드는 법」 지침이 그대로 산다 — 그것이 이 집의 어떻게다.
 
 [위키독스에서 읽기 →](https://wikidocs.net/382545)
-
-## denotecli: 담당자 day-query 설계 검토 통합 타임라인 스펙
-
-작성 2026-02-22 · 수정 2026-09-11 · 태그 botlog, timeline
-
-저널·노트·커밋·건강 데이터를 하루 단위로 엮어 보는 day-query 통합 타임라인 스펙과 검토를 담는다.
-
-[위키독스에서 읽기 →](https://wikidocs.net/382541)
 
 ## sicm-study: 담당자 공개된 모름 - 틀·용어 도끼로 앎의 구도를 삭히는 집
 
